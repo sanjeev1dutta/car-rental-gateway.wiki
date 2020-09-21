@@ -37,27 +37,41 @@
 * [MongoDB](https://hub.docker.com/_/mongo)
 
 
-**Steps to Run:**
+**Steps to Run/Test:**
 1. git clone (car-rental-gateway)
 2. git clone (customer-pii)
 3. once more, git clone (customer-pii) in a separate than step #2
 4. Deploy MongoDB as docker container
    <Command Prompt> docker run --name mongo -p 27017:27017 -d mongo
 5. Navigate (in command window) to #1 step folder location in local
-   5.1 <Command Prompt> npm run start:dev
+   5.1 Command Prompt> npm run start:dev
 6. Navigate (in command window) to #2 step folder location in local
    **6.1.** Command Prompt> set PORT=4000
    **6.2** Command Prompt> set PIIDB=EU
    **6.1** Command Prompt> npm run start:dev
 7. Navigate (in command window) to #3 step folder location in local
-   **7.1** <Command Prompt> set PORT=5000
-   **7.2** <Command Prompt> set PIIDB=USA
-   **7.3** <Command Prompt> npm run start:dev
+   **7.1** Open and edit the config.ts (in the root folder, corresponds an another PII database) to something like, URL: 'mongodb://localhost/carrental2'
+   **7.2** Command Prompt> set PORT=5000
+   **7.3** Command Prompt> set PIIDB=USA
+   **7.4** Command Prompt> npm run start:dev
 8. Open three browser windows/tabs
    **8.1** Tab 1: Navigate to 'http://localhost:3000/swagger'
    **8.2** Tab 2: Navigate to 'http://localhost:4000/swagger'
    **8.3** Tab 3: Navigate to 'http://localhost:5000/swagger'
 
+**Note:** 
+* Please refer the Postman [collection](https://drive.google.com/file/d/1XaP-wKaAoSBplXiHc3HtCdXavX33AvE8/view?usp=sharing) that I exported from testing standpoint
+* one can use Postman or SwaggerUI to test the endpoints
+
+**Possible future enhancement recommendeations:**
+1. Rich and Responsive UI to sit around the implemented REST end points
+2. Caching or read optimized database implementation
+3. Persistent and highly available queuing for event sourcing
+4. End to end in a orchestrated container platform (leveraging, Kubernetes, Cloud managed container services, Istio Service Mesh, etc.)
+5. Consuming Geocoding library (e.g., node geocoder) to extract country information 
+6. Implement HADR best practices (Highly Available and Disaster Recovery), etc..
 
 **Screenshots:**
-![https://drive.google.com/file/d/1BsNRXwC2saGue0qbRmEsTJEYQDu7bPIK/view?usp=sharing](image1)
+[image1,](https://drive.google.com/file/d/1BsNRXwC2saGue0qbRmEsTJEYQDu7bPIK/view)
+[image2,](https://drive.google.com/file/d/1Z9kx8nMo1xgxewjU5ja0__8jDA6D6yxT/view)
+[image3](https://drive.google.com/file/d/1_utRDa286WuP7f66SQWWHFRtzlxlv9Df/view)
