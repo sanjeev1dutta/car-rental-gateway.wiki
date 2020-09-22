@@ -71,6 +71,9 @@
 5. Consuming Geocoding library (e.g., node geocoder) to extract country information 
 6. Implement HADR best practices (Highly Available and Disaster Recovery), etc..
 
+**Proposed Architecture (taking future enhancements into consideration)**
+![](https://raw.githubusercontent.com/sanjeev1dutta/car-rental-gateway/master/Car%20Rental%20Distribution%20Platform.jpg)
+
 **Screenshots:**
 [image1,](https://drive.google.com/file/d/1BsNRXwC2saGue0qbRmEsTJEYQDu7bPIK/view)
 [image2,](https://drive.google.com/file/d/1Z9kx8nMo1xgxewjU5ja0__8jDA6D6yxT/view)
