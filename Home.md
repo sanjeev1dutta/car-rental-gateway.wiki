@@ -79,4 +79,4 @@
 
 ![](https://github.com/sanjeev1dutta/car-rental-gateway/blob/master/ditribution_platform.jpg)
 ![](https://github.com/sanjeev1dutta/car-rental-gateway/blob/master/pii_endpoint_country_a.jpg)
-![](https://github.com/sanjeev1dutta/car-rental-gateway/blob/master/pii_endpoint_country_a.jpg)
+![](https://github.com/sanjeev1dutta/car-rental-gateway/blob/master/pii_endpoint_country_b.jpg)
