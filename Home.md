@@ -60,7 +60,7 @@
    **8.3** Tab 3: Navigate to 'http://localhost:5000/swagger'
 
 **Note:** 
-* Please refer the Postman [collection](https://drive.google.com/file/d/1XaP-wKaAoSBplXiHc3HtCdXavX33AvE8/view?usp=sharing) that I exported from testing standpoint
+* Please refer the Postman [collection](https://github.com/sanjeev1dutta/car-rental-gateway/blob/master/%60NestJs_Bookings.postman_collection.json) that I exported from testing standpoint
 * one can use Postman or SwaggerUI to test the endpoints
 
 **Possible future enhancement recommendeations:**
