@@ -26,9 +26,8 @@
 **Tools/Technologies/Libraries:**
 * VS Code (IDE)
 * [Robo 3T](https://robomongo.org/) (MongoDB Management Tool)
-* NodeJS (TypeScript)
-* NestJS
-* TypeORM
+* [NestJs](https://docs.nestjs.com/) (TypeScript)
+* [TypeORM](https://typeorm.io/#/)
 * axios
 * bcrypt
 * class-validator class-transformer
